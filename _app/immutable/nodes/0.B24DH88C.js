@@ -1,0 +1,1 @@
+import{g as e,h as t,u as n,x as r}from"../chunks/Cja3pvKg.js";var i=Object.defineProperty,a=((e,t)=>{let n=Object.setPrototypeOf({},null);for(var r in e)i(n,r,{get:e[r],enumerable:!0});return i(n,Symbol.toStringTag,{value:`Module`}),Object.preventExtensions(n)})({prerender:()=>!0});function o(i,a){var o=e(),s=r(o);n(s,()=>a.children),t(i,o)}export{o as component,a as universal};
